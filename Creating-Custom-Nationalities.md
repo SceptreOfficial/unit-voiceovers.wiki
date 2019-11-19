@@ -76,5 +76,5 @@ Return Value:
 Nothing
 
 Example:
-['WEST',['BLU_F','IND_F']] call UVO_fnc_setNationality;
+["WEST",["BLU_F","IND_F"]] call UVO_fnc_setNationality;
 ```
