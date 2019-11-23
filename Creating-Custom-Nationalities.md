@@ -75,6 +75,8 @@ Parameters:
 Return Value:
 Nothing
 
-Example:
+Examples:
 ["WEST",["BLU_F","IND_F"]] call UVO_fnc_setNationality;
+
+["EAST",["rhsgref_faction_nationalist"]] call UVO_fnc_setNationality;
 ```
