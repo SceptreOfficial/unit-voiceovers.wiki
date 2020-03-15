@@ -46,18 +46,18 @@ See Template
 
 If you want to define a custom nationality via config, you will need to:
 1. Create a CfgSounds config of all the sounds you will use. See the BI wiki for more information on this: [https://community.bistudio.com/wiki/Description.ext#CfgSounds](https://community.bistudio.com/wiki/Description.ext#CfgSounds)
-2. Create a nationality definition config following [this template](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/myCustomNationalityConfig.hpp)
+2. Create a nationality definition config following [this template](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/Core%20Templates/myCustomNationalityConfig.hpp)
 3. Include the custom nationality config in your mod's config.cpp.
-4. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls `UVO_fnc_createNationalityFromConfig` to either your mod's config.cpp or your mission's description.ext. [See our template Extended PreInit EH](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/description.ext).
+4. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls `UVO_fnc_createNationalityFromConfig` to either your mod's config.cpp or your mission's description.ext. [See our template Extended PreInit EH](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/Core%20Templates/description.ext).
 
 # Create Custom Nationality via Script
 
 If you want to define a custom nationality via script, you will need to:
 1. Create a CfgSounds config of all the sounds you will use. See the BI wiki for more information on this: [https://community.bistudio.com/wiki/Description.ext#CfgSounds](https://community.bistudio.com/wiki/Description.ext#CfgSounds)
-2. Create a script calling `UVO_fnc_createNationality` following [this template](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/myCustomNationality.sqf). **Please note that the arrays must be in order. If a category of phrases is unused, use an empty array:** `[]`
-3. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls your script in your mission's description.ext. [See our template Extended PreInit EH](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/description.ext).
+2. Create a script calling `UVO_fnc_createNationality` following [this template](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/Core%20Templates/myCustomNationality.sqf). **Please note that the arrays must be in order. If a category of phrases is unused, use an empty array:** `[]`
+3. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls your script in your mission's description.ext. [See our template Extended PreInit EH](https://github.com/SceptreOfficial/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/Core%20Templates/description.ext).
 
-_If you want to see how the functions are used together, see our test-bed mission [here](https://github.com/SceptreOfficial/unit-voiceovers/tree/master/Custom%20Nationality%20Templates/CustomNationalityTest.Stratis)._
+_If you want to see how the functions are used together, see our test-bed mission [here](https://github.com/SceptreOfficial/unit-voiceovers/tree/master/Custom%20Nationality%20Templates/Sample%20Mission/CustomNationalityTest.Stratis)._
 
 # Setting a faction to an already created nationality
 
